@@ -12,9 +12,6 @@ public class Vista_Partida extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Vista_Partida.class.getName());
 
-    /**
-     * Creates new form Vista_Partida
-     */
     public Vista_Partida() {
         initComponents();
         setTitle("Tres en raya");
@@ -22,12 +19,6 @@ public class Vista_Partida extends javax.swing.JFrame {
         setLocationRelativeTo(null); // centra la ventana en la pantalla
     }
 
-    /**
-     * Devuelve los 9 botones en el orden VISUAL del GridLayout 3x3
-     * (de izquierda a derecha y de arriba abajo).
-     * OJO: no coincide con la numeración jButton1..jButton9, porque en el
-     * diseñador se añadieron en otro orden (1, 5, 7, 8, 6, 9, 4, 2, 3).
-     */
     public javax.swing.JButton[] getBotones() {
         return new javax.swing.JButton[] {
             jButton1, jButton5, jButton7,
@@ -105,24 +96,6 @@ public class Vista_Partida extends javax.swing.JFrame {
      * @param args the command line arguments
      */
     public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
-        try {
-            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
-                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
-                    break;
-                }
-            }
-        } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
-            logger.log(java.util.logging.Level.SEVERE, null, ex);
-        }
-        //</editor-fold>
-
-        /* Create and display the form */
         java.awt.EventQueue.invokeLater(() -> new Vista_Partida().setVisible(true));
     }
 
