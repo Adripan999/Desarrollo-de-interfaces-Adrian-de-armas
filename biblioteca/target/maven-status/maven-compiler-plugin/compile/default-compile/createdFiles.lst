@@ -1,0 +1,8 @@
+com\aula\biblioteca\BibliotecaApp.class
+com\aula\biblioteca\modelo\Biblioteca.class
+com\aula\biblioteca\vista\VistaNuevoLibro.class
+com\aula\biblioteca\controlador\ControladorPrincipal.class
+com\aula\biblioteca\vista\VistaNuevoLibro$ConversorEntero.class
+com\aula\biblioteca\modelo\Libro.class
+com\aula\biblioteca\controlador\ControladorNuevoLibro.class
+com\aula\biblioteca\vista\VistaPrincipal.class
